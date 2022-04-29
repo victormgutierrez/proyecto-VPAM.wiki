@@ -60,7 +60,8 @@ R: Planificamos el diseño del ventilador que va a ser de un tamaño pequeño qu
 Nombres	Rol	Sem 6	Sem 7	Sem 8	Sem 9	Sem 10
 Walter. P	Diseñador	0	2	2	1	1
  Victor. M	Jefe constructor	1	1	1	1	2
-Andres. T	Constructor	0	2	1	1	1
+Andres. T	Constructor	0	2	1
+	1	1
 
 
 
