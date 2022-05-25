@@ -1,1 +1,1 @@
-asasa
+A lo largo del proyecto nos encargaremos de distribuir las funciones equitativamente haremos lo mejor que podamos utilizaremos toda nuestas capacidades motrices e intelectuales.
